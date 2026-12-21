@@ -1,0 +1,13 @@
+{
+  "name": "smart-team-task-manager-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Starter HTTP API for the Smart Team Task Manager",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
